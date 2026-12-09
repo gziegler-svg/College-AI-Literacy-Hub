@@ -1,54 +1,47 @@
-# College AI Literacy Hub — nursing study guide
+# College AI Literacy Hub
 
-This repository contains the **AI Study Guide for Nursing Students** application. It was imported from the nursing app's Manus checkpoint `ceef6491` into the previously empty `gziegler-svg/College-AI-Literacy-Hub` GitHub repository. It does not contain a separate College AI Literacy Hub website.
+A public, static educational website for community college students. The main hub covers AI foundations, tool selection and prompting, academic policies and citations, and career pathways. The nursing study guide is a dedicated section at `/nursing`.
 
-The guide teaches ethical AI study habits through Foundation Building and Training Your Brain. It includes the Study Path Navigator, an AI tools directory, a prompt library, conversation examples, downloadable guides, student testimonial submissions, and owner-only testimonial deletion at `/admin/testimonials`.
+The hub was recovered from its original Manus project, checkpoint `aefb9028`, and combined with the nursing guide from checkpoint `ceef6491`. The original AI literacy self-assessment, syllabus decoder, tool filters, educational content, images, and PDF resources are retained. Testimonial submissions, notifications, and owner-only deletion have been removed for this static release.
 
-## Run the application
+## Development
 
-Use Node.js 22 or newer and pnpm 10.4.1, as declared in `package.json`. Keep `pnpm-lock.yaml` and the `patches/` directory together.
+Use Node.js 22 and pnpm 10.4.1. Keep `pnpm-lock.yaml` and the Wouter patch together.
 
-```bash
+```sh
 corepack enable
 corepack prepare pnpm@10.4.1 --activate
 pnpm install --frozen-lockfile
-cp .env.example .env
-# Fill .env with your deployment's configuration; never commit real credentials.
-pnpm dev
-```
-
-The development server starts on port 3000 by default. Set `PORT` to choose a different port.
-
-```bash
 pnpm check
-pnpm build
-pnpm start
+pnpm test:static
+pnpm build:pages
+pnpm preview:pages
 ```
 
-`pnpm build` creates the frontend in `dist/public` and the Express server in `dist/index.js`. The project uses React 19, TypeScript, Vite, Tailwind CSS, Express, tRPC, and Drizzle with MySQL-compatible storage.
+`pnpm dev` is the original Manus development-server command. `pnpm build:pages` is the production command for GitHub Pages. It builds only the frontend and creates physical directories for all published routes, allowing direct links and refreshes without a Node server.
 
-## Database, authentication, and services
+The GitHub Pages build does not need a database, OAuth account, API keys, email service, or Manus hosting. Older backend/framework source and migrations are retained for provenance but are not deployed. Do not apply old migrations to a live database as part of this release.
 
-Most study content comes from `content-data.json`. Testimonial submissions and deletion need a configured MySQL-compatible database. Drizzle schema and migration files are included in `drizzle/`; deploy them only to the intended database after reviewing the migrations. Database contents and internal query logs were not exported.
+## Site structure
 
-Manus supplies the original deployment's OAuth, session, and forge-service configuration. The copied source does not transfer these credentials or establish equivalent services on another host. Configure the values listed in `.env.example` through the deployment's secret manager. Only public frontend configuration belongs in `VITE_` variables.
+The main hub routes are `/`, `/foundations`, `/toolkit`, `/policy`, and `/careers`. The nursing routes are `/nursing` and its tools, study-path, prompt-library, context-guide, foundation, training, examples, and resources pages.
 
-Owner-only testimonial access checks the authenticated user's `openId` against `OWNER_OPEN_ID`. New submissions call Manus's `notifyOwner` service. This channel targets the Manus project owner; the source does not configure or prove delivery to a specific email address. Its notification text also contains an old temporary preview URL that should be updated before a new deployment.
+The original main hub content is in `client/src/hub/`. The nursing content remains in `client/src/pages/` and `content-data.json`. `static-routes.json` lists published paths. The base-aware asset helper supports both the initial GitHub repository URL and the custom domain.
 
-## Test safety and import validation
+## Automatic GitHub publishing
 
-**Do not run `pnpm test` against a live or shared database.** Existing testimonial integration tests call the actual database and notification service. The admin suite deletes every row in the testimonials table during setup and cleanup. Configure a disposable test database and test-only services, or isolate/mock the tests before running them.
+`.github/workflows/pages.yml` validates the static code, builds the site, and deploys it when changes are pushed to `main`. In repository **Settings → Pages → Build and deployment**, select **GitHub Actions**.
 
-During source validation on December 9, 2026, `pnpm check` and `pnpm build` passed. The existing suite passed 7 of 8 tests. The owner list test expected one testimonial and received two; concurrent suites sharing the database can cause this failure. The tests were not rerun after their destructive database behavior was identified. No application logic was changed as part of the import.
+The initial review URL is `https://gziegler-svg.github.io/College-AI-Literacy-Hub/`. Review the full hub and nursing guide there before changing your domain. GitHub's configured Pages base path is passed to Vite automatically. No hardcoded repository base is needed in the source.
 
-## Repository import versus website hosting
+## Porkbun custom domain
 
-This upload stores the source on GitHub. It does not publish a new site, change DNS, migrate live testimonials, or mount the app at `collegeailiteracyhub.com/nursing`.
+Keep the domain registered at Porkbun. GitHub Pages is the website host; Manus is the coding assistant. A domain transfer or a second domain purchase is not required.
 
-GitHub Pages alone cannot run this application's Express server, tRPC API, authentication, or database features. Deploy the full app to a Node-capable host, or integrate the nursing content into the actual hub site's project. Serving a separate app under a `/nursing` path requires deployment routing and adjustments to root-relative frontend routes, static asset paths, and API/auth endpoints.
+Do not change DNS until the review site is approved. First verify domain ownership in GitHub, then add `collegeailiteracyhub.com` in repository **Settings → Pages → Custom domain**. Afterward update Porkbun's web-hosting DNS records to GitHub Pages and enable HTTPS once GitHub provisions the certificate. Preserve unrelated MX/TXT email records and other subdomains.
 
-## Included files
+GitHub's official custom-domain guide is at https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site . Porkbun's guide is at https://kb.porkbun.com/article/64-how-to-connect-your-domain-to-github-pages . Follow the current provider instructions when making the cutover.
 
-Application code is in `client/`, `server/`, and `shared/`. The six PDF study resources are in `client/public/`. `generate_pdfs.py` is the optional ReportLab resource-generation script. Build configuration, the lockfile, the Wouter patch, content files, and database migrations are included.
+## Future updates
 
-Credentials, environment files, internal `.manus` database-query logs, `node_modules`, generated build outputs, and the original Git history were excluded from the import. The original Manus project and its remote remain unchanged.
+Ask Manus to change the site, review the changes, and push approved code to this repository. GitHub Actions rebuilds and publishes it. Keep secrets and private data out of this public repository; no student submissions are collected by this static release.

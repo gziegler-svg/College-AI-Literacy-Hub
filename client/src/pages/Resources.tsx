@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Download, FileText, GraduationCap } from "lucide-react";
 import { Link } from "wouter";
 import { toast } from "sonner";
+import { siteAsset } from "@/lib/sitePaths";
 // PDF files are now generated using Python/ReportLab and stored in /public
 
 const resources = [
@@ -67,7 +68,7 @@ export default function Resources() {
   const handleDownload = (pdfPath: string, title: string) => {
     // Create a link element and trigger download
     const link = document.createElement('a');
-    link.href = pdfPath;
+    link.href = siteAsset(pdfPath);
     link.download = pdfPath.split('/').pop() || 'download.pdf';
     document.body.appendChild(link);
     link.click();

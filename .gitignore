@@ -107,11 +107,7 @@ temp/
 *.sqlite3
 .project-config.json
 
-# GitHub export: private platform state and credentials
+# Internal Manus data and local secrets are never part of public source exports.
 .manus/
-.manus-logs/
 .env.*
 !.env.example
-.secrets/
-*.pem
-*.key

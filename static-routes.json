@@ -1,0 +1,16 @@
+[
+  { "path": "/", "title": "College AI Literacy Hub" },
+  { "path": "/foundations", "title": "AI Foundations | College AI Literacy Hub" },
+  { "path": "/toolkit", "title": "Toolkit & Prompting | College AI Literacy Hub" },
+  { "path": "/policy", "title": "Policy & Citations | College AI Literacy Hub" },
+  { "path": "/careers", "title": "Career Pathways | College AI Literacy Hub" },
+  { "path": "/nursing", "title": "AI Study Guide for Nursing Students" },
+  { "path": "/nursing/tools", "title": "AI Tools | Nursing Study Guide" },
+  { "path": "/nursing/study-path", "title": "Study Path Navigator | Nursing Study Guide" },
+  { "path": "/nursing/prompt-library", "title": "Prompt Library | Nursing Study Guide" },
+  { "path": "/nursing/context-guide", "title": "Guiding AI Conversations | Nursing Study Guide" },
+  { "path": "/nursing/foundation", "title": "Foundation Building | Nursing Study Guide" },
+  { "path": "/nursing/training", "title": "Training Your Brain | Nursing Study Guide" },
+  { "path": "/nursing/examples", "title": "Example Conversations | Nursing Study Guide" },
+  { "path": "/nursing/resources", "title": "Study Resources | Nursing Study Guide" }
+]

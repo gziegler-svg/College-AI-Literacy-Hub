@@ -37,7 +37,6 @@ const navSections: NavSection[] = [
     title: "Putting It All Together",
     links: [
       { href: "/examples", label: "Example Conversations" },
-      { href: "/testimonials", label: "Student Success Stories" },
     ],
   },
 ];
@@ -50,7 +49,7 @@ export default function MobileNav() {
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
-      <SheetTrigger asChild className="md:hidden">
+      <SheetTrigger asChild className="lg:hidden">
         <Button variant="ghost" size="icon" aria-label="Open menu">
           <Menu className="h-6 w-6" />
         </Button>
