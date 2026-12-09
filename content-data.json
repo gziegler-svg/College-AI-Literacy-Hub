@@ -1,0 +1,512 @@
+{
+  "aiTools": [
+    {
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "provider": "Google",
+      "url": "https://notebooklm.google.com",
+      "description": "Transform dense textbooks and lecture notes into audio podcasts and interactive study guides. Perfect for auditory learners who want to absorb complex material while commuting or exercising.",
+      "category": ["deep-learning", "application", "critical-thinking"],
+      "features": [
+        "Upload PDFs, notes, and textbooks",
+        "Generate audio podcasts discussing content",
+        "Create study guides and summaries",
+        "Answer questions about materials",
+        "Excellent for auditory learning"
+      ],
+      "bestFor": "Deep learning of complex topics like pathophysiology and disease processes",
+      "cost": "Free",
+      "icon": "📚"
+    },
+    {
+      "id": "goblin-tools",
+      "name": "Goblin Tools",
+      "provider": "Independent",
+      "url": "https://goblin.tools",
+      "description": "A collection of simple, focused tools designed to break down overwhelming tasks into manageable steps. Originally created for neurodivergent students but helpful for everyone managing complex study schedules.",
+      "category": ["memorization", "deep-learning"],
+      "features": [
+        "Magic ToDo: Break tasks into steps",
+        "Formalizer: Adjust text tone",
+        "Professor: Explain concepts at different levels",
+        "Compiler: Turn braindumps into actions",
+        "Estimator: Time management for tasks"
+      ],
+      "bestFor": "Study planning, breaking down complex topics, managing overwhelming workload",
+      "cost": "Free",
+      "icon": "🧰"
+    },
+    {
+      "id": "boodlebox",
+      "name": "BoodleBox",
+      "provider": "BoodleBox",
+      "url": "https://boodlebox.ai",
+      "description": "A collaborative AI platform built specifically for education that provides access to multiple premium AI models (ChatGPT, Claude, Gemini, Perplexity, and more) in one secure, FERPA-compliant interface. Features 96% token reduction for environmental sustainability.",
+      "category": ["deep-learning", "application", "critical-thinking", "collaboration"],
+      "features": [
+        "Access multiple AI models in one platform",
+        "5 premium prompts/day + unlimited basic model usage (free tier)",
+        "FERPA compliant, SOC 2 certified - no training on your data",
+        "96% token reduction for environmental sustainability",
+        "Collaboration features - share chats with study groups",
+        "Knowledge upload capabilities",
+        "Compare responses from different AI models",
+        "Lifelong access after graduation"
+      ],
+      "bestFor": "Deep learning, application, and critical thinking - especially when you want to compare multiple AI perspectives on complex clinical scenarios",
+      "cost": "Free tier (5 premium prompts/day)",
+      "icon": "🎓",
+      "featured": true,
+      "environmentalImpact": "Uses 96% fewer tokens per conversation, significantly reducing environmental impact compared to standard AI tools"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "provider": "Google",
+      "url": "https://gemini.google.com",
+      "description": "Google's conversational AI assistant that excels at iterative learning conversations. Use it to generate practice questions, explain complex concepts, create study materials, and simulate patient scenarios.",
+      "category": ["memorization", "deep-learning", "application", "critical-thinking"],
+      "features": [
+        "Generate practice questions and case studies",
+        "Explain pathophysiology and mechanisms",
+        "Create study guides and summaries",
+        "Role-play patient scenarios",
+        "Format care plans and documentation",
+        "Iterative conversation refinement"
+      ],
+      "bestFor": "All study types - from memorization to critical thinking and clinical reasoning",
+      "cost": "Free tier available",
+      "icon": "✨"
+    },
+    {
+      "id": "quizlet",
+      "name": "Quizlet",
+      "provider": "Quizlet Inc.",
+      "url": "https://quizlet.com",
+      "description": "Create and study flashcards with AI-powered features. The platform uses spaced repetition to optimize your memorization of lab values, medications, and terminology.",
+      "category": ["memorization"],
+      "features": [
+        "AI-generated flashcards from notes",
+        "Spaced repetition algorithm",
+        "Multiple study modes (learn, test, match)",
+        "Mobile app for on-the-go studying",
+        "Collaborative study sets"
+      ],
+      "bestFor": "Memorizing lab values, medications, terminology, and normal ranges",
+      "cost": "Free tier available",
+      "icon": "🎴"
+    }
+  ],
+  "studyTypes": {
+    "foundation": {
+      "title": "Foundation Building",
+      "description": "Master the fundamentals through memorization and deep understanding before moving to application.",
+      "icon": "🏗️",
+      "types": [
+        {
+          "id": "memorization",
+          "title": "Memorization",
+          "description": "Build your knowledge base by memorizing essential facts, values, and terminology that form the foundation of nursing practice.",
+          "icon": "🧠",
+          "tools": ["quizlet", "gemini"],
+          "examples": [
+            "Lab values and normal ranges",
+            "Medication names and classifications",
+            "Medical terminology",
+            "Anatomical structures",
+            "Vital sign parameters"
+          ],
+          "techniques": [
+            "Spaced repetition with flashcards",
+            "Active recall practice",
+            "Mnemonic generation",
+            "Chunking information into groups",
+            "Regular self-testing"
+          ]
+        },
+        {
+          "id": "deep-learning",
+          "title": "Deep Learning",
+          "description": "Develop comprehensive understanding of complex concepts, mechanisms, and processes that underpin clinical practice.",
+          "icon": "🔬",
+          "tools": ["notebooklm", "gemini", "goblin-tools"],
+          "examples": [
+            "Pathophysiology of diseases",
+            "Pharmacology mechanisms of action",
+            "Body system interactions",
+            "Disease progression patterns",
+            "Physiological responses to interventions"
+          ],
+          "techniques": [
+            "Breaking down complex concepts into simpler parts",
+            "Creating analogies and metaphors",
+            "Building concept maps",
+            "Listening to AI-generated teaching dialogues",
+            "Explaining concepts in your own words"
+          ]
+        }
+      ]
+    },
+    "training": {
+      "title": "Training Your Brain",
+      "description": "Develop higher-order thinking skills through application and critical reasoning. This is where you learn to think like a nurse.",
+      "icon": "🎯",
+      "types": [
+        {
+          "id": "application",
+          "title": "Application",
+          "description": "Apply your knowledge to real clinical scenarios, developing the practical skills needed for patient care.",
+          "icon": "⚕️",
+          "tools": ["gemini"],
+          "examples": [
+            "Creating nursing care plans",
+            "Selecting appropriate interventions",
+            "Documenting patient care (SBAR)",
+            "Calculating medication dosages",
+            "Implementing evidence-based practices"
+          ],
+          "techniques": [
+            "Working through case studies",
+            "Practicing 'what would you do if...' scenarios",
+            "Developing care plans with rationales",
+            "Role-playing patient interactions",
+            "Applying protocols to specific situations"
+          ]
+        },
+        {
+          "id": "critical-thinking",
+          "title": "Critical Thinking",
+          "description": "Master clinical reasoning and judgment through prioritization, analysis, and evaluation of complex patient situations.",
+          "icon": "🧩",
+          "tools": ["gemini"],
+          "examples": [
+            "Prioritizing multiple patient needs",
+            "Analyzing assessment data for patterns",
+            "Evaluating intervention effectiveness",
+            "Making clinical judgment decisions",
+            "Preparing for Next Generation NCLEX (NGN)"
+          ],
+          "techniques": [
+            "Socratic questioning",
+            "Analyzing multiple patient scenarios",
+            "Identifying priority interventions",
+            "Evaluating outcomes and adjusting plans",
+            "Practicing NGN-style questions"
+          ]
+        }
+      ]
+    }
+  },
+  "promptTemplates": [
+    {
+      "id": "memorization-flashcards",
+      "category": "memorization",
+      "tier": "foundation",
+      "title": "Generate Flashcards",
+      "description": "Create effective flashcards for memorizing key information",
+      "template": "I'm a senior nursing student studying for [EXAM/TOPIC]. Create 10 flashcards for [SPECIFIC TOPIC - e.g., cardiac medications, electrolyte imbalances]. Format each as:\n\nFront: [Question or term]\nBack: [Answer with brief explanation]\n\nFocus on information I need to recall quickly in clinical situations.",
+      "variables": ["EXAM/TOPIC", "SPECIFIC TOPIC"],
+      "exampleFilled": "I'm a senior nursing student studying for my pharmacology exam. Create 10 flashcards for beta-blocker medications. Format each as:\n\nFront: [Question or term]\nBack: [Answer with brief explanation]\n\nFocus on information I need to recall quickly in clinical situations."
+    },
+    {
+      "id": "memorization-mnemonics",
+      "category": "memorization",
+      "tier": "foundation",
+      "title": "Create Mnemonics",
+      "description": "Generate memorable mnemonics for complex lists or sequences",
+      "template": "I need to memorize [LIST OF ITEMS - e.g., cranial nerves, signs of infection]. Create a memorable mnemonic device that will help me recall these in order. Make it relevant to nursing practice if possible.",
+      "variables": ["LIST OF ITEMS"],
+      "exampleFilled": "I need to memorize the signs of hyperkalemia: tall peaked T waves, prolonged PR interval, widened QRS, loss of P waves. Create a memorable mnemonic device that will help me recall these in order. Make it relevant to nursing practice if possible."
+    },
+    {
+      "id": "deep-learning-explain",
+      "category": "deep-learning",
+      "tier": "foundation",
+      "title": "Explain Complex Concept",
+      "description": "Get a clear, layered explanation of difficult topics",
+      "template": "I'm a BSN student and I'm struggling to understand [COMPLEX TOPIC]. Can you:\n\n1. Explain it in simple terms first\n2. Then explain the mechanism/process in detail\n3. Give me a clinical example of why this matters\n4. Create an analogy to help me remember it\n\nMake sure to explain at a senior nursing student level, not oversimplified.",
+      "variables": ["COMPLEX TOPIC"],
+      "exampleFilled": "I'm a BSN student and I'm struggling to understand the renin-angiotensin-aldosterone system (RAAS). Can you:\n\n1. Explain it in simple terms first\n2. Then explain the mechanism/process in detail\n3. Give me a clinical example of why this matters\n4. Create an analogy to help me remember it\n\nMake sure to explain at a senior nursing student level, not oversimplified."
+    },
+    {
+      "id": "deep-learning-compare",
+      "category": "deep-learning",
+      "tier": "foundation",
+      "title": "Compare and Contrast",
+      "description": "Understand differences and similarities between related concepts",
+      "template": "Create a comparison table for [CONCEPT A] vs [CONCEPT B]. Include these columns:\n- Mechanism/Pathophysiology\n- Key Signs & Symptoms\n- Nursing Interventions\n- Patient Teaching Points\n- Common Medications\n\nHighlight the most important differences I need to know for exams and clinical practice.",
+      "variables": ["CONCEPT A", "CONCEPT B"],
+      "exampleFilled": "Create a comparison table for Type 1 Diabetes vs Type 2 Diabetes. Include these columns:\n- Mechanism/Pathophysiology\n- Key Signs & Symptoms\n- Nursing Interventions\n- Patient Teaching Points\n- Common Medications\n\nHighlight the most important differences I need to know for exams and clinical practice."
+    },
+    {
+      "id": "application-care-plan",
+      "category": "application",
+      "tier": "training",
+      "title": "Develop Care Plan",
+      "description": "Create comprehensive nursing care plans with rationales",
+      "template": "I need to create a nursing care plan for a patient with [CONDITION/SITUATION]. Using the NANDA format:\n\n1. Identify the priority nursing diagnosis\n2. Write 2 SMART goals (specific, measurable, achievable, relevant, time-bound)\n3. List 4 nursing interventions with evidence-based rationales\n4. Describe evaluation criteria\n\nPatient context: [AGE, RELEVANT HISTORY, CURRENT STATUS]\n\nFormat as a table with columns: Diagnosis | Goals | Interventions | Rationales | Evaluation",
+      "variables": ["CONDITION/SITUATION", "AGE, RELEVANT HISTORY, CURRENT STATUS"],
+      "exampleFilled": "I need to create a nursing care plan for a patient with acute exacerbation of COPD. Using the NANDA format:\n\n1. Identify the priority nursing diagnosis\n2. Write 2 SMART goals (specific, measurable, achievable, relevant, time-bound)\n3. List 4 nursing interventions with evidence-based rationales\n4. Describe evaluation criteria\n\nPatient context: 68-year-old male, 40-pack-year smoking history, currently on 2L O2 via nasal cannula, SpO2 88%, respiratory rate 28, using accessory muscles\n\nFormat as a table with columns: Diagnosis | Goals | Interventions | Rationales | Evaluation"
+    },
+    {
+      "id": "application-practice-questions",
+      "category": "application",
+      "tier": "training",
+      "title": "Generate Practice Questions",
+      "description": "Create realistic practice questions with detailed rationales",
+      "template": "Create 5 NCLEX-style practice questions about [TOPIC] at the application level. For each question:\n\n1. Write a realistic clinical scenario\n2. Provide 4 answer options\n3. Indicate the correct answer\n4. Explain why the correct answer is right\n5. Explain why each wrong answer is incorrect\n\nMake the scenarios realistic to what I'd see in clinical practice.",
+      "variables": ["TOPIC"],
+      "exampleFilled": "Create 5 NCLEX-style practice questions about administering blood transfusions at the application level. For each question:\n\n1. Write a realistic clinical scenario\n2. Provide 4 answer options\n3. Indicate the correct answer\n4. Explain why the correct answer is right\n5. Explain why each wrong answer is incorrect\n\nMake the scenarios realistic to what I'd see in clinical practice."
+    },
+    {
+      "id": "critical-thinking-prioritization",
+      "category": "critical-thinking",
+      "tier": "training",
+      "title": "Practice Prioritization",
+      "description": "Develop clinical judgment through prioritization scenarios",
+      "template": "Present me with a scenario where I have [NUMBER] patients with competing needs. For each patient, give me:\n- Brief clinical situation\n- Current vital signs\n- Pending tasks/concerns\n\nThen ask me to prioritize which patient I should see first and why. After I respond, provide feedback on my clinical reasoning and explain the correct prioritization using ABC (Airway, Breathing, Circulation) and Maslow's hierarchy principles.\n\nTopic area: [CLINICAL SETTING - e.g., med-surg floor, ICU, ER]",
+      "variables": ["NUMBER", "CLINICAL SETTING"],
+      "exampleFilled": "Present me with a scenario where I have 4 patients with competing needs. For each patient, give me:\n- Brief clinical situation\n- Current vital signs\n- Pending tasks/concerns\n\nThen ask me to prioritize which patient I should see first and why. After I respond, provide feedback on my clinical reasoning and explain the correct prioritization using ABC (Airway, Breathing, Circulation) and Maslow's hierarchy principles.\n\nTopic area: medical-surgical floor"
+    },
+    {
+      "id": "critical-thinking-ngn",
+      "category": "critical-thinking",
+      "tier": "training",
+      "title": "NGN Case Study Practice",
+      "description": "Prepare for Next Generation NCLEX with complex case studies",
+      "template": "Create a Next Generation NCLEX (NGN) style case study about [CLINICAL SITUATION]. Include:\n\n1. Patient scenario with trending data (vitals, labs over time)\n2. A matrix/grid question asking me to identify relevant assessment findings\n3. A bow-tie question where I select:\n   - The priority problem\n   - Two most important actions\n   - Two parameters to monitor\n\nAfter I answer, provide detailed rationales for correct and incorrect choices. Focus on clinical reasoning, not just facts.",
+      "variables": ["CLINICAL SITUATION"],
+      "exampleFilled": "Create a Next Generation NCLEX (NGN) style case study about a patient with sepsis. Include:\n\n1. Patient scenario with trending data (vitals, labs over time)\n2. A matrix/grid question asking me to identify relevant assessment findings\n3. A bow-tie question where I select:\n   - The priority problem\n   - Two most important actions\n   - Two parameters to monitor\n\nAfter I answer, provide detailed rationales for correct and incorrect choices. Focus on clinical reasoning, not just facts."
+    }
+  ],
+  "conversationExamples": [
+    {
+      "id": "poor-vs-good-prompting",
+      "title": "Poor vs. Good Prompting",
+      "category": "deep-learning",
+      "description": "See how adding context and specificity transforms AI responses",
+      "poorExample": {
+        "prompt": "Explain heart failure",
+        "response": "Heart failure is a condition where the heart can't pump blood effectively. It can be caused by various factors and leads to symptoms like shortness of breath and fatigue.",
+        "issues": [
+          "Too generic and textbook-like",
+          "Doesn't specify learning level",
+          "No context for why you need this information",
+          "Response lacks depth for nursing students"
+        ]
+      },
+      "goodExample": {
+        "prompt": "I'm a senior BSN student preparing for my cardiac exam. I understand the basic definition of heart failure, but I'm struggling to understand the pathophysiology of left-sided vs right-sided heart failure. Can you:\n\n1. Explain the mechanism of each type\n2. Describe how the symptoms differ and why\n3. Give me a memory trick to remember which symptoms go with which type\n4. Explain what this means for nursing interventions\n\nI need this at a level appropriate for NCLEX preparation, not oversimplified.",
+        "response": "Great question! Let's break down left vs. right-sided heart failure with the detail you need for NCLEX...\n\n**Left-Sided Heart Failure - The 'Backup into Lungs' Problem**\nWhen the left ventricle fails, it can't pump blood forward effectively into systemic circulation. This causes blood to back up into the left atrium, then into the pulmonary veins and capillaries...\n\n[Detailed explanation continues with mechanisms, symptoms, memory tricks, and nursing implications]",
+        "improvements": [
+          "Specified learning level (senior BSN, NCLEX prep)",
+          "Stated existing knowledge to avoid repetition",
+          "Requested specific format and depth",
+          "Explained the 'why' behind the question",
+          "Got a detailed, clinically relevant response"
+        ]
+      }
+    },
+    {
+      "id": "iterative-refinement",
+      "title": "Iterative Refinement",
+      "category": "application",
+      "description": "Building on responses to deepen understanding",
+      "conversation": [
+        {
+          "role": "student",
+          "message": "I need to create a care plan for a patient with pneumonia. Can you help me identify priority nursing diagnoses?",
+          "context": "Initial request - somewhat vague"
+        },
+        {
+          "role": "ai",
+          "message": "For a patient with pneumonia, priority nursing diagnoses typically include:\n1. Impaired Gas Exchange\n2. Ineffective Airway Clearance\n3. Risk for Infection...",
+          "context": "Generic response to vague prompt"
+        },
+        {
+          "role": "student",
+          "message": "Thanks. Let me give you more context. My patient is a 72-year-old with community-acquired pneumonia, SpO2 of 89% on room air, productive cough with thick yellow sputum, temp 101.8°F, and respiratory rate of 26. Which diagnosis should be my #1 priority and why?",
+          "context": "Added specific clinical details - much better!"
+        },
+        {
+          "role": "ai",
+          "message": "With those specific findings, **Impaired Gas Exchange** should be your #1 priority. Here's why:\n\nYour patient's SpO2 of 89% on room air indicates hypoxemia, which is immediately life-threatening. While the ineffective airway clearance (evidenced by thick sputum) is contributing to the problem, the impaired gas exchange is the more critical issue requiring immediate intervention...\n\n[Detailed clinical reasoning continues]",
+          "context": "Much more specific and clinically useful response"
+        },
+        {
+          "role": "student",
+          "message": "That makes sense. Now can you help me write 2 SMART goals for this diagnosis and 4 interventions with rationales? Format it as a table I can use for my clinical paperwork.",
+          "context": "Iterating on the response with specific format request"
+        },
+        {
+          "role": "ai",
+          "message": "[Provides detailed table with SMART goals, interventions, and evidence-based rationales specific to this patient's situation]",
+          "context": "Targeted, formatted response ready to use"
+        }
+      ],
+      "keyLessons": [
+        "Start broad, then add specific clinical details",
+        "Each response can prompt a more focused follow-up",
+        "Specify the format you need for your actual work",
+        "Build context over multiple exchanges",
+        "Don't settle for generic responses - ask for specifics"
+      ]
+    },
+    {
+      "id": "socratic-method",
+      "title": "Learning Through Questioning",
+      "category": "critical-thinking",
+      "description": "Let AI question your thinking to develop clinical reasoning",
+      "conversation": [
+        {
+          "role": "student",
+          "message": "I want to practice clinical reasoning for my exam. I'll describe a patient scenario, and I want you to ask me Socratic questions to guide my thinking - don't give me the answers, make me think through it. Ready?",
+          "context": "Setting up AI to be a study partner, not just answer-giver"
+        },
+        {
+          "role": "ai",
+          "message": "Perfect! I'll guide you with questions rather than giving answers. Go ahead with your scenario.",
+          "context": "AI understands the role"
+        },
+        {
+          "role": "student",
+          "message": "I have a post-op patient, day 2 after abdominal surgery. Temp is 100.9°F, incision is red around the edges, patient rates pain as 8/10. I'm thinking I should give pain medication first.",
+          "context": "Student proposes an action"
+        },
+        {
+          "role": "ai",
+          "message": "Good start. Before we jump to interventions, let's think through your assessment:\n\n1. What could be causing the elevated temperature on post-op day 2?\n2. What does the redness around the incision edges tell you?\n3. How might the pain level relate to these other findings?\n4. What's your priority - the pain or something else? Why?",
+          "context": "AI asks guiding questions instead of giving answers"
+        },
+        {
+          "role": "student",
+          "message": "Oh, wait. The fever plus incision redness could mean infection. The pain might be high because of the infection, not just surgical pain. I should assess the incision more thoroughly first and maybe notify the provider before giving pain meds.",
+          "context": "Student reasons through the problem"
+        },
+        {
+          "role": "ai",
+          "message": "Excellent clinical reasoning! You recognized the pattern. Now:\n\n1. What specific assessment data would you gather about that incision?\n2. What would make you call the provider immediately vs. continuing to monitor?\n3. Should you hold the pain medication entirely, or is there a way to address both concerns?",
+          "context": "AI continues to guide deeper thinking"
+        }
+      ],
+      "keyLessons": [
+        "Tell AI to ask questions, not give answers",
+        "Use AI to practice clinical reasoning",
+        "Let AI challenge your initial thinking",
+        "Build the habit of asking 'why' before acting",
+        "This method trains your brain for real clinical situations"
+      ]
+    }
+  ],
+  "contextEngineeringPrinciples": [
+    {
+      "id": "specify-level",
+      "title": "Specify Your Learning Level",
+      "description": "Always tell the AI your education level and context so it can tailor responses appropriately.",
+      "examples": [
+        "I'm a senior BSN student preparing for NCLEX",
+        "I'm in my first semester of nursing school",
+        "I'm studying for my pharmacology final - I need advanced detail",
+        "Explain this at a level appropriate for new grad nurses"
+      ],
+      "why": "Without context, AI defaults to general explanations that might be too simple or too complex for your needs."
+    },
+    {
+      "id": "state-goal",
+      "title": "State Your Goal",
+      "description": "Explain why you need this information and how you'll use it.",
+      "examples": [
+        "I need to understand this for an exam question about prioritization",
+        "I'm creating a study guide to review before clinical",
+        "I want to be able to explain this to a patient in simple terms",
+        "I need to write a care plan for my clinical paperwork"
+      ],
+      "why": "Knowing your goal helps AI format and focus the response appropriately."
+    },
+    {
+      "id": "specify-format",
+      "title": "Specify Format and Structure",
+      "description": "Tell AI exactly how you want the information organized.",
+      "examples": [
+        "Create a comparison table with columns for...",
+        "Give me 5 practice questions with detailed rationales",
+        "Format this as a nursing care plan with NANDA diagnoses",
+        "Explain this in 3 levels: simple, detailed, clinical application"
+      ],
+      "why": "Structured responses are easier to study from and can be directly used in your work."
+    },
+    {
+      "id": "iterate-refine",
+      "title": "Iterate and Refine",
+      "description": "Don't accept the first response - build on it with follow-up questions.",
+      "examples": [
+        "That's helpful, now can you give me a clinical example?",
+        "I understand the mechanism, but why does this matter for nursing care?",
+        "Can you make this more specific to pediatric patients?",
+        "This is too general - I need details about [specific aspect]"
+      ],
+      "why": "AI conversations get better as you add context and specificity over multiple exchanges."
+    },
+    {
+      "id": "set-constraints",
+      "title": "Set Constraints",
+      "description": "Tell AI what to focus on and what to exclude.",
+      "examples": [
+        "Focus only on nursing interventions, not medical management",
+        "I already know the basic definition, skip to pathophysiology",
+        "Use NCLEX-style format and difficulty",
+        "Include only evidence-based interventions with citations"
+      ],
+      "why": "Constraints help AI avoid wasting time on information you don't need."
+    },
+    {
+      "id": "use-as-partner",
+      "title": "Use AI as a Study Partner",
+      "description": "Engage in active learning rather than passive information consumption.",
+      "examples": [
+        "Quiz me on this topic with 10 questions",
+        "I'll explain this concept to you, then correct any mistakes I make",
+        "Ask me Socratic questions to help me think through this case",
+        "Challenge my clinical reasoning on this scenario"
+      ],
+      "why": "Active engagement with AI builds deeper understanding and retention than just reading responses."
+    }
+  ],
+  "studyPathQuestions": [
+    {
+      "id": "understanding-check",
+      "question": "Can you explain the basic concept in your own words?",
+      "foundationAnswer": "No",
+      "trainingAnswer": "Yes",
+      "weight": "foundation"
+    },
+    {
+      "id": "recall-check",
+      "question": "Do you know the key facts, values, or terms related to this topic?",
+      "foundationAnswer": "No",
+      "trainingAnswer": "Yes",
+      "weight": "foundation"
+    },
+    {
+      "id": "application-check",
+      "question": "Can you apply this knowledge to a patient scenario?",
+      "foundationAnswer": "No",
+      "trainingAnswer": "Yes",
+      "weight": "training"
+    },
+    {
+      "id": "confidence-check",
+      "question": "Do you feel confident explaining this to a classmate?",
+      "foundationAnswer": "No",
+      "trainingAnswer": "Yes",
+      "weight": "training"
+    },
+    {
+      "id": "assessment-check",
+      "question": "Can you establish the normal and abnormal findings for patients with this specific problem?",
+      "foundationAnswer": "No",
+      "trainingAnswer": "Yes",
+      "weight": "training"
+    }
+  ]
+}
