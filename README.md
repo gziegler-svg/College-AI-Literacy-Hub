@@ -32,13 +32,15 @@ The original main hub content is in `client/src/hub/`. The nursing content remai
 
 `.github/workflows/pages.yml` validates the static code, builds the site, and deploys it when changes are pushed to `main`. In repository **Settings → Pages → Build and deployment**, select **GitHub Actions**.
 
-The initial review URL is `https://gziegler-svg.github.io/College-AI-Literacy-Hub/`. Review the full hub and nursing guide there before changing your domain. GitHub's configured Pages base path is passed to Vite automatically. No hardcoded repository base is needed in the source.
+The main site is `https://collegeailiteracyhub.com/`, and the nursing guide is `https://collegeailiteracyhub.com/nursing/`. The repository's default GitHub Pages URL redirects to this custom domain. GitHub's configured Pages base path is passed to Vite automatically; no hardcoded repository base is needed in the source.
 
 ## Porkbun custom domain
 
 Keep the domain registered at Porkbun. GitHub Pages is the website host; Manus is the coding assistant. A domain transfer or a second domain purchase is not required.
 
-Do not change DNS until the review site is approved. First verify domain ownership in GitHub, then add `collegeailiteracyhub.com` in repository **Settings → Pages → Custom domain**. Afterward update Porkbun's web-hosting DNS records to GitHub Pages and enable HTTPS once GitHub provisions the certificate. Preserve unrelated MX/TXT email records and other subdomains.
+The GitHub Pages custom domain is `collegeailiteracyhub.com`. Porkbun's root A records are `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`. The `www` CNAME is `gziegler-svg.github.io`. These records use a 600-second TTL. The old root hosting IP was replaced; the unrelated `nursingstudytoolkit` subdomain was left unchanged. No email records were changed.
+
+Public DNS and HTTPS loading of both the main hub and the direct nursing route were verified after the cutover. Preserve unrelated email records and other subdomains during future DNS changes. GitHub manages the site's HTTPS certificate.
 
 GitHub's official custom-domain guide is at https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site . Porkbun's guide is at https://kb.porkbun.com/article/64-how-to-connect-your-domain-to-github-pages . Follow the current provider instructions when making the cutover.
 
